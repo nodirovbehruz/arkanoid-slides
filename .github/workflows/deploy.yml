@@ -22,8 +22,8 @@ jobs:
         with:
           node-version: 20
           cache: npm
-      - run: npm ci
-      - run: npm run build -- --base /arkanoid-slides/
+      - run: npm install --ignore-scripts
+      - run: npx slidev build --base /arkanoid-slides/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
