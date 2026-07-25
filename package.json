@@ -1,0 +1,18 @@
+{
+  "name": "arkanoid-slides",
+  "private": true,
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "latest",
+    "@slidev/theme-seriph": "latest",
+    "vue": "latest"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "^1.2.119",
+    "playwright-chromium": "^1.62.0"
+  }
+}
